@@ -1,0 +1,9 @@
+{
+  "name": "Evo3PageCacheManager",
+  "type": "plugin",
+  "name_in_evo": "Evo3PageCacheManager",
+  "category": "Cache",
+  "description": "Saves a document without clearing the cached pages of the whole site",
+  "author": "Nicola1971",
+  "image": "assets/plugins/evo3pagecachemanager/thumb.webp"
+}
